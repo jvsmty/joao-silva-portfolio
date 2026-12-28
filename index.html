@@ -228,7 +228,7 @@ img,video{-webkit-user-drag:none}
 #lightbox.open{display:flex}
 .lb-stage{position:relative;display:flex;align-items:center;justify-content:center;max-width:100%;max-height:100%;cursor:grab}
 .lb-stage.dragging{cursor:grabbing}
-/* a midia ampliada ocupa a tela de verdade (video de 540px tambem):
+/* a midia ampliada ocupa a tela de verdade (video menor tambem):
    altura pela proporcao de cada midia (--lb-ar, posta pelo JS) */
 #lightbox-img,#lightbox-video{height:min(86vh,calc(94vw / var(--lb-ar,1)),calc(1100px / var(--lb-ar,1)));height:min(86dvh,calc(94vw / var(--lb-ar,1)),calc(1100px / var(--lb-ar,1)));width:auto;aspect-ratio:var(--lb-ar,1)/1;max-width:94vw;max-height:86dvh;object-fit:contain;display:block;-webkit-user-drag:none;user-select:none;-webkit-user-select:none}
 #lightbox-video{background:#111;cursor:pointer}
@@ -762,7 +762,7 @@ footer a:hover{color:var(--accent)}
       </figure>
 
       <figure class="h-media">
-        <video draggable="false" class="h-video" src="assets/halloween-04.mp4" poster="assets/halloween-04-poster.jpg" muted loop playsinline preload="metadata" tabindex="0" aria-label="Vídeo de Joao Silva com a equipe caracterizada caminhando em área externa. Clique para pausar ou reproduzir."></video>
+        <video draggable="false" class="h-video" src="assets/halloween-04.mp4?v=hq3" poster="assets/halloween-04-poster.jpg?v=hq3" muted loop playsinline preload="metadata" tabindex="0" aria-label="Vídeo de Joao Silva com a equipe caracterizada caminhando em área externa. Clique para pausar ou reproduzir."></video>
       </figure>
 
       <figure class="h-media">
@@ -816,7 +816,7 @@ footer a:hover{color:var(--accent)}
       </figure>
 
       <figure class="h-media">
-        <video draggable="false" class="h-video" src="assets/halloween-20.mp4" poster="assets/halloween-20-poster.jpg" muted loop playsinline preload="metadata" tabindex="0" aria-label="Vídeo em close de Joao Silva interpretando o palhaço de Halloween. Clique para pausar ou reproduzir."></video>
+        <video draggable="false" class="h-video" src="assets/halloween-20.mp4?v=hq3" poster="assets/halloween-20-poster.jpg?v=hq3" muted loop playsinline preload="metadata" tabindex="0" aria-label="Vídeo em close de Joao Silva interpretando o palhaço de Halloween. Clique para pausar ou reproduzir."></video>
         <button class="sound-toggle" type="button" aria-pressed="false" aria-label="Ativar som do vídeo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" focusable="false"><path d="M11 5 6 9H3v6h3l5 4z" fill="currentColor" stroke="none"/><path class="waves" d="M15.5 8.5a5 5 0 0 1 0 7"/><path class="waves" d="M18.4 5.6a9 9 0 0 1 0 12.8"/></svg><span class="sound-label">Ativar som</span></button>
       </figure>
       </div>
